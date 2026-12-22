@@ -1,5 +1,7 @@
 ## Unreleased
 
+- Fix SATA SMART collection for disks reported as `scsi` when the first query finds them in standby (#3080)
+
 - Fix the Windows agent not falling back to the default sensors when LibreHardwareMonitor finds none (#3090)
 
 - Fix missing Windows temperatures after a temp cleaner deletes part of the LibreHardwareMonitor helper (#3089)
