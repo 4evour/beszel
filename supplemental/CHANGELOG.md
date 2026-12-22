@@ -1,5 +1,7 @@
 ## Unreleased
 
+- Fix SATA SMART collection for disks reported as `scsi` when the first query finds them in standby (#3080)
+
 - Add a Swap usage column to the systems overview (#2140)
 
 - Add tags for systems (#87)
